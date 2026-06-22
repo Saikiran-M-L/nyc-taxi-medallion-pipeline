@@ -593,23 +593,4 @@ The final output is a Databricks dashboard that allows users to analyze:
 
 The project demonstrates a complete end-to-end data engineering workflow using real datasets, Medallion Architecture, Delta tables, SQL validation, and dashboard reporting.
 
----
 
-## Future Improvements
-
-Possible future improvements include:
-
-- Use Databricks Auto Loader for incremental file ingestion.
-- Add workflow scheduling for automated pipeline runs.
-- Add more months of taxi data.
-- Add more granular weather mapping by borough or airport station.
-- Add forecasting for taxi demand.
-- Add anomaly detection for unusual demand or revenue patterns.
-- Add unit tests for transformation logic.
-- Add data quality expectations using Delta Live Tables or another validation framework.
-
----
-
-## Author
-
-Project developed as a Data Engineering portfolio project using Databricks Free Edition.
